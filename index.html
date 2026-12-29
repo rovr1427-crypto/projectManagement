@@ -110,11 +110,13 @@ label.sl output{text-align:right}input[type=range]{accent-color:#ff3d8b;width:10
 .match button[aria-pressed=true]{background:var(--k);color:#fff}.match button:disabled{background:var(--c);color:var(--k);animation:pop .4s}.match .bad{animation:shake .16s 3;background:#ff9db0;color:var(--k)}
 .pick{display:flex;flex-wrap:wrap;gap:12px 10px;margin-block:12px 24px}.pick .btn[aria-pressed=true]{background:var(--c,#1d1547);color:var(--k)}
 .narrow{max-width:820px;margin:auto;padding-block:clamp(24px,4vw,48px) 70px}.narrow h1{font-size:clamp(32px,5vw,48px);margin-bottom:10px}.narrow h2{font-size:26px}
+.part{margin:30px 0 14px}.tf{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tally{position:sticky;top:60px;z-index:5;background:#1d1547;color:#fff;font-weight:700;border-radius:12px;padding:8px 16px;margin-top:16px}
+@media(max-width:520px){.tally{top:88px}}
 .score{font:400 clamp(64px,14vw,120px)/1 var(--big);direction:ltr;text-align:right}
 .sum{background:var(--c);color:var(--k);border-block:2.5px solid var(--k);margin-top:-2.5px;--y:#ffffffb8;--p:#1d1547}.sum mark.p{color:#fff}
 .sum summary{cursor:pointer;padding-block:16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:64px}.sum summary::-webkit-details-marker{display:none}.sum summary h2{font-size:clamp(22px,3vw,30px)}.sum summary::after{content:"+";font:400 34px/1 var(--big)}.sum[open] summary::after{content:"−"}
 .sum .cols{columns:340px;column-gap:40px;padding-bottom:26px}.sum section{break-inside:avoid;margin-bottom:18px}.sum h3{font-size:20px;margin-bottom:4px}.sum li{margin-top:5px}.sum ul{margin:0;padding-inline-start:20px}
 body.cover .sum mark:not(.open){background:#1d1547;color:transparent}
 </style>
-<script src="data1.js"></script><script src="data2.js"></script><script src="explain.js"></script><script src="viz.js"></script><script src="app.js"></script>
+<script src="data1.js"></script><script src="data2.js"></script><script src="explain.js"></script><script src="viz.js"></script><script src="mock.js"></script><script src="app.js"></script>
 </body></html>
